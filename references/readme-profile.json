@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 221｜New-Chinese Spot-Colour Print: condenses a photo into a small, seal-like New-Chinese print — silhouettes, large flat colour areas, white carved lines and positive-negative shapes with slightly rough edges, ink dropouts, slight misregistration and paper fibre, so it looks printed by woodcut, screen or stencil rather than painted — in two to four low-to-mid saturation spot colours taken from the photo (one structural colour, one focal colour, black or a dark tone for text, cream paper for space), set in wide Eastern-style white space with a few slim, modern book-typography words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-221 or asks for New-Chinese, woodcut, risograph or spot-colour print illustration with Eastern white space from a photo.",
-  "short_description": "新中式专色版画留白：把照片收成一枚章印般的小型专色版画，四周东方留白",
+  "short_description": "斑驳掉墨轮廓·木刻版画·文人花笺：把照片收成一枚章印般的小型专色版画，四周东方留白",
   "zh-CN": {
-    "name": "新中式专色版画留白",
+    "name": "斑驳掉墨轮廓·木刻版画·文人花笺",
+    "old_name": "新中式专色版画留白",
+    "open": "把实拍的景物印成斑驳的版画，落在粗棉纸底上，边角还点着朱红。手指划过去，能摸到干墨和纸纤维。",
+    "points": [
+      {
+        "title": "厚油彩印成了粗棉布",
+        "text": "三个人坐在海滩的遮阳伞下歇着，原图里用厚油彩堆出来的鼓鼓伞面，成品里换成了透着纸毛的干墨色块。拿在手里，就像一块木刻印花的粗棉布，干爽又糙手。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "用干笔扫出冲劲",
+        "text": "运球的篮球手那张，把软绵绵的慢门虚影换成了硬刮出来的墨痕，几道发毛的黑色干笔横着扫过去，中间还露着白缝。身影明明定在纸上，被拖尾一扯，人还在往右猛冲。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "专色得先分好工，别平均铺满：主色拿来托底，用低饱和的色块把大结构撑住；点题色只占一小块地方，落在印章或者小物件上，专门用来抢眼。写提示词的时候把面积定好，画面就不会散。",
+    "trick_prompt": "米白纤维纸底专色木刻版画，低饱和主色概括轮廓，带粗粝掉墨与白色刻线，一小块点题色提亮局部，大片留白配细瘦衬线字。",
+    "when": "挑主体清楚、有动势的照片：滑雪的人、运球的球手、红墙前的跑车，或者海边的彩伞。",
     "tagline": "把照片收成一枚章印般的小型新中式专色版画，四周是大片东方留白。",
     "look": "照片被概括成一枚章印般的小型版画：剪影、大色块、白色刻线和正负形，边缘略粗粝，带掉墨、轻微套印偏差和纸张纤维，像印出来而不是画出来。颜色是从照片里取的两到四种中低饱和专色：一个主色压住结构，一个点题色抓住焦点，黑或深色负责文字和少量轮廓，米白纸面占大半。主体可偏心、贴边或局部裁切，四周是东方式的大片留白。留白或角落里放几处细瘦、带现代书刊排版感的小字。",
     "traits": [
