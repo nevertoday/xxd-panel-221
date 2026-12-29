@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 221｜New-Chinese Spot-Colour Print: condenses a photo into a small, seal-like New-Chinese print — silhouettes, large flat colour areas, white carved lines and positive-negative shapes with slightly rough edges, ink dropouts, slight misregistration and paper fibre, so it looks printed by woodcut, screen or stencil rather than painted — in two to four low-to-mid saturation spot colours taken from the photo (one structural colour, one focal colour, black or a dark tone for text, cream paper for space), set in wide Eastern-style white space with a few slim, modern book-typography words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-221 or asks for New-Chinese, woodcut, risograph or spot-colour print illustration with Eastern white space from a photo.",
+  "skill_description": "XXD Panel 221｜Flaked Ink Outlines · Woodcut Print · Literati Notepaper: condenses a photo into a small, seal-like New-Chinese print — silhouettes, large flat colour areas, white carved lines and positive-negative shapes with slightly rough edges, ink dropouts, slight misregistration and paper fibre, so it looks printed by woodcut, screen or stencil rather than painted — in two to four low-to-mid saturation spot colours taken from the photo (one structural colour, one focal colour, black or a dark tone for text, cream paper for space), set in wide Eastern-style white space with a few slim, modern book-typography words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-221 or asks for New-Chinese, woodcut, risograph or spot-colour print illustration with Eastern white space from a photo. Formerly New-Chinese Spot-Colour Print.",
   "short_description": "斑驳掉墨轮廓·木刻版画·文人花笺：把照片收成一枚章印般的小型专色版画，四周东方留白",
   "zh-CN": {
     "name": "斑驳掉墨轮廓·木刻版画·文人花笺",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "New-Chinese Spot-Colour Print",
+    "name": "Flaked Ink Outlines · Woodcut Print · Literati Notepaper",
+    "old_name": "New-Chinese Spot-Colour Print",
+    "open": "Turn photographed scenes into mottled prints on coarse cotton paper, with vermilion touches at the corners. Run a finger over them and you can feel the dry ink and paper fibres.",
+    "points": [
+      {
+        "title": "Thick paint turns into rough cotton cloth",
+        "text": "In the beach-umbrella image, three people rest beneath the parasols. The bulging canopies, built up in thick oil paint in the original, become dry blocks of ink with the paper fibres showing through. Held in your hand, it feels like coarse cotton printed with a woodcut: dry and rough to the touch.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Dry brush for a burst of speed",
+        "text": "In the basketball image, the soft, slow-shutter blur of the dribbling player gives way to hard-scraped ink marks. Several fuzzy black dry-brush strokes sweep horizontally across the image, with white gaps showing through the middle. The figure is fixed on the paper, yet the trailing marks pull it into a charge to the right.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Give each spot colour its own job before you start; don't spread them all evenly across the image. Use the main colour as a base, with low-saturation blocks to hold the large shapes together. Keep the accent colour to a small area, on a seal or a little object, where it can catch the eye. Specify how much space the accent colour takes up in the prompt and the image won't feel scattered.",
+    "trick_prompt": "Off-white fibrous paper, spot-colour woodcut print, low-saturation main colours simplifying the large shapes, rough ink loss and white carved lines, a small accent-colour area brightening one part, broad blank space with slender serif lettering.",
+    "when": "Choose photos with a clear subject and a sense of movement: a skier, a basketball player dribbling, a sports car in front of a red wall, or colourful parasols by the sea.",
     "tagline": "Condenses a photo into a small, seal-like New-Chinese spot-colour print in wide Eastern white space.",
     "look": "Your photo is reduced to a small print with the presence of a seal stamp: silhouettes, large flat colour areas, white carved lines and positive-negative shapes, with slightly rough edges, ink dropouts, slight misregistration and visible paper fibre, so it looks printed rather than painted. It uses two to four muted spot colours taken from the photo: one main colour carries the structure, one accent marks the focus, black or a dark tone handles text and a few outlines, and cream paper fills most of the page. The subject can sit off-centre, touch an edge or be partly cropped, surrounded by wide, Eastern-style empty space. A few slim words with a modern book-design feel sit in the margins or a corner.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "新中式の特色版画と余白",
-    "tagline": "写真を、印章のような小さな新中式の特色版画にまとめ、まわりに東洋的な余白を広く取ります。",
+    "name": "かすれた墨の輪郭・木版画・文人風の花箋",
+    "old_name": "新中式の特色版画と余白",
+    "open": "写真に撮った風景を、かすれた版画にして粗いコットン紙に刷り、隅には朱色を添えます。指でなぞると、乾いた墨と紙の繊維に触れられそうです。",
+    "points": [
+      {
+        "title": "厚塗りの油彩が粗いコットン布のように",
+        "text": "海辺のパラソルの下で、3人がひと休みしている絵です。元の写真では厚い油彩でこんもり盛り上げたパラソルの布が、完成した絵では紙の毛羽立ちが透ける乾いた墨の色面に変わっています。手に取ると、木版で模様を刷った粗いコットン布のようで、さらっとしていて、ざらりとした手触りです。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "ドライブラシで勢いを出す",
+        "text": "ドリブルするバスケットボール選手の絵です。やわらかなスローシャッターのブレを、硬く削ったような墨の跡に置き換え、毛羽立った黒いドライブラシの線が何本も横に走り、その間には白い隙間も見えます。人影は紙の上に止まっているのに、後ろへ引く線に引っぱられて、右へ勢いよく進んでいるようです。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "特色は先に役割を分け、画面全体に均等に広げないのがコツです。主色は土台に使い、彩度を抑えた色面で大きな形を支えます。ポイントになる色は小さな面積にとどめ、スタンプや小物に置いて目を引かせます。プロンプトで色の面積を指定すると、画面が散らかりません。",
+    "trick_prompt": "生成り色の繊維紙を背景にした特色木版画。彩度を抑えた主色で輪郭をまとめ、粗い墨のかすれと白い刻線を入れる。小さな差し色で一部を明るくし、大きな余白と細身のセリフ体を組み合わせる。",
+    "when": "主役がはっきりしていて、動きのある写真に向いています。スキーをする人、ドリブルする選手、赤い壁の前のスポーツカー、海辺のカラフルなパラソルなどです。",
+    "tagline": "写真を小さな印章のような現代中国風の特色版画にまとめ、まわりに東洋的な余白を広く取ります。",
     "look": "写真を印章のような小さな版画にまとめます。シルエット、大きな色面、白い彫り線、ポジとネガの形で描き、縁は少し粗く、かすれ、わずかな版ずれ、紙の繊維が残り、描いたというより刷ったように見えます。色は写真から取った中〜低彩度の特色二〜四色で、主色が構造を支え、差し色が焦点をつくり、黒や濃い色が文字と少しの輪郭を受け持ち、生成りの紙面が大半を占めます。主役は中心から外したり、端に寄せたり、一部を切ったりしてよく、まわりには東洋的な広い余白があります。余白や隅には、現代の書籍組版のような細い文字が少し入ります。",
     "traits": [
-      "木版と孔版",
-      "特色二〜四色",
+      "木版とシルクスクリーンの版画",
+      "2〜4種の特色",
       "印章のような小さな主役",
       "東洋的な余白",
-      "書籍風の細い文字"
+      "書籍の細身の文字"
     ],
     "good": [
       "東洋的な趣や輪郭のはっきりした景色：塔、梅の枝、遠い山、小舟",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "신중식 별색 판화와 여백",
-    "tagline": "사진을 낙관처럼 작은 신중식 별색 판화로 거두고, 주변에 동양적인 여백을 넓게 둡니다.",
+    "name": "군데군데 벗겨진 잉크 윤곽 · 목판화 · 문인 시전지",
+    "old_name": "신중식 별색 판화와 여백",
+    "open": "사진으로 찍은 풍경을 얼룩진 판화로 찍어 거친 코튼지 위에 얹고, 모서리에는 주홍을 살짝 찍었어요. 손가락으로 쓸어 보면 마른 잉크와 종이 섬유가 느껴질 것 같아요.",
+    "points": [
+      {
+        "title": "두툼한 유화 물감이 거친 무명천으로",
+        "text": "세 사람이 해변의 파라솔 아래 앉아 쉬는 그림이에요. 원본 사진에서는 두툼한 유화 물감으로 불룩하게 쌓아 올린 파라솔 면이 완성된 그림에서는 종이 결이 비치는 마른 잉크 색면으로 바뀌었어요. 손에 쥐면 목판화로 찍은 거친 무명천처럼 보송하면서도 까슬한 느낌이 들어요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "드라이 브러시로 밀어붙이는 힘",
+        "text": "드리블하는 농구 선수 그림은 부드럽게 번지는 느린 셔터로 생긴 흐릿한 잔상이 거칠게 긁어낸 먹 자국으로 바뀌었어요. 가장자리가 보풀처럼 일어난 검은 드라이 브러시 자국 몇 줄이 가로로 쓸고 지나가고, 가운데에는 흰 틈이 드러나요. 인물은 종이 위에 멈춰 있는데도 꼬리처럼 끌리는 자국 때문에 오른쪽으로 세차게 달려가는 것 같아요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "별색은 먼저 역할을 나눠야 해요. 화면 전체에 고르게 깔지 말고, 주조색으로 바탕을 잡고 채도가 낮은 색면으로 큰 구조를 잡아요. 포인트 색은 작은 부분에만 써서 도장이나 작은 물건에 얹고 시선을 끌어요. 프롬프트에 면적을 정해 두면 화면이 흩어지지 않아요.",
+    "trick_prompt": "미색 섬유지 바탕의 별색 목판화, 채도가 낮은 주조색으로 큰 구조를 잡고, 거친 잉크 벗겨짐과 흰색 새김선, 작은 포인트 색으로 일부를 밝게 강조, 넓은 여백과 가늘고 긴 세리프체",
+    "when": "중심 대상이 뚜렷하고 움직임이 있는 사진을 골라요. 스키 타는 사람, 드리블하는 농구 선수, 붉은 벽 앞의 스포츠카, 또는 해변의 알록달록한 파라솔이 잘 어울려요.",
+    "tagline": "사진을 도장 같은 작은 현대 중국풍 별색 판화로 압축해 넓은 동양적 여백에 담아요.",
     "look": "사진을 낙관 같은 작은 판화로 정리합니다. 실루엣, 큰 색면, 흰 새김선, 양각과 음각의 형태로 그리며, 가장자리는 조금 거칠고 잉크 빠짐, 살짝 어긋난 판, 종이 섬유가 남아 그린 것이 아니라 찍은 것처럼 보입니다. 색은 사진에서 가져온 중저채도 별색 두세 가지에서 네 가지로, 주색이 구조를 받치고 포인트 색이 초점을 잡으며, 검정이나 짙은 색이 글자와 약간의 윤곽을 맡고, 미색 종이가 대부분을 차지합니다. 주인공은 한쪽으로 치우치거나 가장자리에 붙거나 일부가 잘려도 되며, 주변은 동양적인 넓은 여백입니다. 여백이나 모서리에는 현대 책 조판 같은 가는 글자가 조금 들어갑니다.",
     "traits": [
-      "목판과 공판",
+      "목판화와 실크스크린",
       "별색 2~4가지",
-      "낙관 같은 작은 주인공",
-      "동양적 여백",
-      "책 조판풍 가는 글자"
+      "도장 같은 작은 모티프",
+      "동양적인 여백",
+      "책과 간행물의 작은 활자"
     ],
     "good": [
       "동양적 정취가 있거나 윤곽이 뚜렷한 풍경: 탑, 매화 가지, 먼 산, 작은 배",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "طبعة صينية جديدة بألوان موضعية وفراغ",
-    "tagline": "يكثّف الصورة في طبعة صينية جديدة صغيرة كالختم بألوان موضعية، يحيط بها فراغ شرقي واسع.",
+    "name": "ملامح بحبر متقشّر · طباعة بالحفر على الخشب · ورق رسائل مزخرف",
+    "old_name": "طبعة صينية جديدة بألوان موضعية وفراغ",
+    "open": "تُطبع المناظر المصوّرة في هيئة طبعات خشبية يظهر فيها الحبر متقطعاً، على ورق قطني خشن، وتظهر لمسات من الأحمر الزنجفري عند الزوايا. يمرّ الإصبع عليها، فيُحَسّ بالحبر الجاف وألياف الورق.",
+    "points": [
+      {
+        "title": "صار الطلاء السميك قماشاً قطنياً خشناً",
+        "text": "ثلاثة أشخاص يستريحون تحت مظلات الشاطئ. في الصورة الأصلية، صُنعت أسطح المظلات المنتفخة من طبقات كثيفة من الطلاء الزيتي؛ أما في الصورة النهائية فتحولت إلى مساحات حبر جافة تظهر ألياف الورق من خلالها. عند حملها، تشبه قطعة قماش قطني خشن مطبوعة بطباعة خشبية، جافة وخشنة الملمس.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "مسحات جافة تمنح الحركة اندفاعاً",
+        "text": "في صورة لاعب كرة السلة وهو يراوغ بالكرة، حلّت آثار الحبر المحفورة بحدة محل أثر الحركة الناعم الناتج عن بطء الغالق. تمتد عدة مسحات سوداء خشنة بفرشاة شبه جافة أفقياً، وتظهر بينها شقوق بيضاء. تبدو هيئة اللاعب ثابتة على الورق، لكن ذيول الحبر تشدّها، فتبدو كأنها تندفع بقوة نحو اليمين.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "لكل لون طباعة خاص وظيفته، فلا توزّع الألوان بالتساوي على كامل الصورة: اجعل اللون الرئيسي قاعدة، وثبّت البنية الكبيرة بمساحات منخفضة التشبع، واحصر لون الإبراز في جزء صغير، مثل ختم أو غرض صغير، ليلفت الانتباه. وحين تحدّد المساحة في الموجّه، لن تتشتت الصورة.",
+    "trick_prompt": "طباعة خشبية بألوان طباعة خاصة على ورق عاجي ليفي، لون رئيسي منخفض التشبع يختزل الحدود، آثار حبر خشنة ومتآكلة وخطوط حفر بيضاء، مساحة صغيرة من لون إبراز لإضاءة جزء محدد، فراغات واسعة وحروف رفيعة ذات زوائد نهائية.",
+    "when": "يناسب صوراً موضوعها واضح وفيها حركة: أشخاص يتزلجون، لاعب كرة سلة يراوغ بالكرة، سيارة رياضية أمام جدار أحمر، أو مظلات ملونة على الشاطئ.",
+    "tagline": "يحوّل الصورة إلى طبعة صغيرة بطابع صيني معاصر، تشبه الختم، وسط فراغ شرقي واسع.",
     "look": "تُختزل صورتك إلى طبعة صغيرة لها حضور الختم: ظلال وكتل لونية مسطحة كبيرة وخطوط محفورة بيضاء وأشكال موجبة وسالبة، بحواف خشنة قليلاً، مع انقطاعات في الحبر وانزياح طفيف في الطباعة وألياف ورق ظاهرة، فتبدو مطبوعة لا مرسومة. تستخدم من لونين إلى أربعة ألوان موضعية هادئة مأخوذة من الصورة: لون رئيسي يحمل البنية، ولون يبرز البؤرة، وأسود أو لون داكن للنص وقليل من الحدود، وورق كريمي يملأ معظم الصفحة. قد يكون العنصر بعيداً عن المركز أو ملاصقاً للحافة أو مقتطعاً جزئياً، ويحيط به فراغ واسع بروح شرقية. وتظهر في الهوامش أو في زاوية كلمات قليلة رفيعة بإحساس تصميم الكتب الحديث.",
     "traits": [
-      "طباعة خشبية وحريرية",
-      "لونان إلى أربعة ألوان موضعية",
-      "عنصر صغير كالختم",
-      "فراغ شرقي",
-      "خط كتب رفيع"
+      "طباعة بالحفر على الخشب والشاشة الحريرية",
+      "من لونين إلى أربعة ألوان طباعة خاصة",
+      "موضوع صغير على هيئة ختم",
+      "فراغ شرقي واسع",
+      "حروف رفيعة للمطبوعات"
     ],
     "good": [
       "مناظر ذات روح شرقية أو حدود واضحة: باغودا، غصن برقوق مزهر، جبال بعيدة، قارب صغير",

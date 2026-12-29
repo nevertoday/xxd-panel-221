@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 221｜New-Chinese Spot-Colour Print
+# XXD Panel 221｜Flaked Ink Outlines · Woodcut Print · Literati Notepaper
 
 **Condenses a photo into a small, seal-like New-Chinese spot-colour print in wide Eastern white space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Turn photographed scenes into mottled prints on coarse cotton paper, with vermilion touches at the corners. Run a finger over them and you can feel the dry ink and paper fibres.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Thick paint turns into rough cotton cloth"><br><strong>Thick paint turns into rough cotton cloth</strong><br>In the beach-umbrella image, three people rest beneath the parasols. The bulging canopies, built up in thick oil paint in the original, become dry blocks of ink with the paper fibres showing through. Held in your hand, it feels like coarse cotton printed with a woodcut: dry and rough to the touch.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Dry brush for a burst of speed"><br><strong>Dry brush for a burst of speed</strong><br>In the basketball image, the soft, slow-shutter blur of the dribbling player gives way to hard-scraped ink marks. Several fuzzy black dry-brush strokes sweep horizontally across the image, with white gaps showing through the middle. The figure is fixed on the paper, yet the trailing marks pull it into a charge to the right.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Give each spot colour its own job before you start; don't spread them all evenly across the image. Use the main colour as a base, with low-saturation blocks to hold the large shapes together. Keep the accent colour to a small area, on a seal or a little object, where it can catch the eye. Specify how much space the accent colour takes up in the prompt and the image won't feel scattered.
+
+Copy this line:
+
+> Off-white fibrous paper, spot-colour woodcut print, low-saturation main colours simplifying the large shapes, rough ink loss and white carved lines, a small accent-colour area brightening one part, broad blank space with slender serif lettering.
+
+**When to use it:** Choose photos with a clear subject and a sense of movement: a skier, a basketball player dribbling, a sports car in front of a red wall, or colourful parasols by the sea.
+
+**Formerly:** New-Chinese Spot-Colour Print<br>**Keywords:** Woodcut and screen print · Two to four spot colours · Seal-like small subject · Eastern white space · Slim book type
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 221 prompt.
 
-- **What it looks like:** Your photo is reduced to a small print with the presence of a seal stamp: silhouettes, large flat colour areas, white carved lines and positive-negative shapes, with slightly rough edges, ink dropouts, slight misregistration and visible paper fibre, so it looks printed rather than painted. It uses two to four muted spot colours taken from the photo: one main colour carries the structure, one accent marks the focus, black or a dark tone handles text and a few outlines, and cream paper fills most of the page. The subject can sit off-centre, touch an edge or be partly cropped, surrounded by wide, Eastern-style empty space. A few slim words with a modern book-design feel sit in the margins or a corner.
-- **Keywords:** Woodcut and screen print · Two to four spot colours · Seal-like small subject · Eastern white space · Slim book type
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
